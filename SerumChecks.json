@@ -1,0 +1,223 @@
+{
+  "blender": "4.3.2",
+  "blend_sha256": "3fd36e4f186ef2b6aea17de3c1f4962d353fb58c95977eb1ade8ed6ca5604469",
+  "fps": 24,
+  "units": "Blender scene units. Frame 1 starts at zero. Camera UV origin bottom left.",
+  "method": [
+    "First active sphere sample = release. Contact = gap to the passive support <= 0.0001.",
+    "S01 net lift via positive gravity. Column height is evaluated liquid geometry above its base.",
+    "S02/S03 negative gravity. Radial displacement is evaluated relative to the still mesh.",
+    "Crest radius tracks the highest positive ring at contact + 9,18,27,36 frames.",
+    "Peak absolute displacement is measured on one radial section, with azimuthal symmetry checked at milestones.",
+    "Visible bead / deformed liquid: evaluated mesh BVH intersections one frame before, at and after contact.",
+    "Geometry animation drives intake, pinch-off, merging and waves. No fluid dynamics claim.",
+    "Projection checks do not measure occlusion, encoded video quality or optical realism."
+  ],
+  "scenes": {
+    "S01": {
+      "frame_range": [
+        1,
+        96
+      ],
+      "cache_embedded": true,
+      "body": "SW1 · Lift sphere | solver",
+      "gravity_z": 0.44499999,
+      "median_free_accel_z": 0.44025993,
+      "release": 14,
+      "contact": 65,
+      "support_z": 1.44200003,
+      "body_z_before_release": 0.39500001,
+      "body_z_at_contact": 1.42101216,
+      "prior_gap": 0.02740288,
+      "gap_at_contact": -1.216e-05,
+      "bead_center_inclusive_samples": 52,
+      "bead_u": [
+        0.45990339,
+        0.53130901
+      ],
+      "bead_v": [
+        0.24743426,
+        0.7315194
+      ],
+      "camera_azimuth_deg": [
+        -18.00000282,
+        19.00000133
+      ],
+      "release_to_contact_seconds": 2.125,
+      "wave_onset": null,
+      "radial_samples": 107,
+      "rotational_error_at_checkpoints": 0.0,
+      "intake_peak_frame": 77,
+      "column_height_start_peak_end": [
+        0.00600001,
+        1.13499996,
+        1.12899995
+      ],
+      "intake_fill_u": [
+        0.45780388,
+        0.52768695
+      ],
+      "intake_fill_v": [
+        0.21189678,
+        0.79525137
+      ],
+      "tip_under_surface_until": 79
+    },
+    "S02": {
+      "frame_range": [
+        97,
+        216
+      ],
+      "cache_embedded": true,
+      "body": "SW2 · Released parcel | solver",
+      "gravity_z": -1.25,
+      "median_free_accel_z": -1.24241638,
+      "release": 132,
+      "contact": 161,
+      "support_z": 0.36500001,
+      "body_z_before_release": 1.38412499,
+      "body_z_at_contact": 0.43349999,
+      "prior_gap": 0.04019093,
+      "gap_at_contact": 0.0,
+      "bead_center_inclusive_samples": 30,
+      "bead_u": [
+        0.49668106,
+        0.50189978
+      ],
+      "bead_v": [
+        0.42602345,
+        0.58855927
+      ],
+      "camera_azimuth_deg": [
+        -16.99999924,
+        28.99999976
+      ],
+      "release_to_contact_seconds": 1.20833333,
+      "wave_onset": 161,
+      "radial_samples": 107,
+      "rotational_error_at_checkpoints": 2e-08,
+      "visible_intersections_before_contact_next": [
+        0,
+        316,
+        340
+      ],
+      "wave_center_first_dz": -0.05799905,
+      "wave_quiet_from": 212,
+      "pool_center_in_frame_during_wave": 51,
+      "wave_active_frames": 51,
+      "wave_azimuth_deg": [
+        14.66956435,
+        28.55430547
+      ],
+      "samples": [
+        {
+          "frame": 170,
+          "crest_radius": 0.19660194,
+          "crest_dz": 0.02221821,
+          "max_abs_dz": 0.02221821,
+          "crest_in_frame_of_16": 16
+        },
+        {
+          "frame": 179,
+          "crest_radius": 0.36407766,
+          "crest_dz": 0.01384962,
+          "max_abs_dz": 0.01411388,
+          "crest_in_frame_of_16": 16
+        },
+        {
+          "frame": 188,
+          "crest_radius": 0.52427185,
+          "crest_dz": 0.0076267,
+          "max_abs_dz": 0.00836443,
+          "crest_in_frame_of_16": 16
+        },
+        {
+          "frame": 197,
+          "crest_radius": 0.684466,
+          "crest_dz": 0.00210658,
+          "max_abs_dz": 0.0036392,
+          "crest_in_frame_of_16": 16
+        }
+      ]
+    },
+    "S03": {
+      "frame_range": [
+        217,
+        336
+      ],
+      "cache_embedded": true,
+      "body": "SW3 · Released parcel | solver",
+      "gravity_z": -1.25,
+      "median_free_accel_z": -1.24348068,
+      "release": 232,
+      "contact": 257,
+      "support_z": 0.36500001,
+      "body_z_before_release": 1.14412498,
+      "body_z_at_contact": 0.43349999,
+      "prior_gap": 0.03346056,
+      "gap_at_contact": 0.0,
+      "bead_center_inclusive_samples": 26,
+      "bead_u": [
+        0.49004585,
+        0.59177965
+      ],
+      "bead_v": [
+        0.33626011,
+        0.68864876
+      ],
+      "camera_azimuth_deg": [
+        -24.00000486,
+        15.00000241
+      ],
+      "release_to_contact_seconds": 1.04166667,
+      "wave_onset": 257,
+      "radial_samples": 107,
+      "rotational_error_at_checkpoints": 2e-08,
+      "visible_intersections_before_contact_next": [
+        0,
+        278,
+        297
+      ],
+      "wave_center_first_dz": -0.05799905,
+      "wave_quiet_from": 308,
+      "pool_center_in_frame_during_wave": 51,
+      "wave_active_frames": 51,
+      "wave_azimuth_deg": [
+        -4.99999945,
+        15.00000241
+      ],
+      "samples": [
+        {
+          "frame": 266,
+          "crest_radius": 0.19660194,
+          "crest_dz": 0.02221821,
+          "max_abs_dz": 0.02221821,
+          "crest_in_frame_of_16": 16
+        },
+        {
+          "frame": 275,
+          "crest_radius": 0.36407766,
+          "crest_dz": 0.01384962,
+          "max_abs_dz": 0.01411388,
+          "crest_in_frame_of_16": 16
+        },
+        {
+          "frame": 284,
+          "crest_radius": 0.52427185,
+          "crest_dz": 0.0076267,
+          "max_abs_dz": 0.00836443,
+          "crest_in_frame_of_16": 16
+        },
+        {
+          "frame": 293,
+          "crest_radius": 0.684466,
+          "crest_dz": 0.00210658,
+          "max_abs_dz": 0.0036392,
+          "crest_in_frame_of_16": 16
+        }
+      ]
+    }
+  },
+  "dimensions_sha256": "167abd9b89ff09ba5c759bb13eed2bf21d0c417d5855c30f6bf6372d98d34ada",
+  "csv_sha256": "be0c46d1708b5acf68268b2bdb4ba478b4ac5c1928a984052bd2b7af65558a61"
+}
