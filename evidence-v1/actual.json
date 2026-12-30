@@ -1,0 +1,201 @@
+{
+  "frames": 336,
+  "png_crc": true,
+  "manifest": "1fb9024b5e00242f2485a144a10960f361ad82809740ab7e6e3409c1572e7d5c",
+  "manifest_rows": 425,
+  "project": "01_project/Aure.blend",
+  "project_sha256": "3fd36e4f186ef2b6aea17de3c1f4962d353fb58c95977eb1ade8ed6ca5604469",
+  "sums": "86ee6a497aefdd283f267d2d721bf2a9858e0949b87f776559066ba59147b4ff",
+  "release_assets": 19,
+  "suite": "6db75ac962ae526ed828b3a4ab17809a877220ab356c2dfd2cca2af172228051",
+  "regressions": {
+    "03_cache/S01/Matrices.csv": "a68fc082f4a9cbfbc9acb059ec244d1349e43467da349244dc95e9bf4fe0eead",
+    "03_cache/S01/simulate_bake_report.json": "b69849471d4ed85ecf28c07559a0ef6d55a248589da1a3cfa227db16629c530a",
+    "03_cache/S02/Matrices.csv": "96c904ce3e1c429a9fd5aed464c307c9211749fb41412a24427187ddd4c38d6b",
+    "03_cache/S02/simulate_bake_report.json": "a0d52544716925b6f6b2d29026b9a00cad0a68a22f7854ca880c3b1e61ea10d9",
+    "03_cache/S03/Matrices.csv": "4e8b7197694905f50227fa8bbb6e1afb59bdab838823d94d12a58df581e3beb1",
+    "03_cache/S03/simulate_bake_report.json": "777802cfde191669a56f8cd2cf0c4eaf590943a1168d89f205e8ad3059284099",
+    "09_evidence/SerumChecks.json": "c23abe04236e6a83447a29218fa0fef71bb0e69a7f3d7bc16a3127145035567c",
+    "09_evidence/SerumDimensions.csv": "167abd9b89ff09ba5c759bb13eed2bf21d0c417d5855c30f6bf6372d98d34ada",
+    "09_evidence/SerumFrames.csv": "be0c46d1708b5acf68268b2bdb4ba478b4ac5c1928a984052bd2b7af65558a61"
+  },
+  "recorded_rerenders": [
+    "04_render/S01/F_0001.png",
+    "04_render/S01/F_0048.png",
+    "04_render/S01/F_0049.png",
+    "04_render/S01/F_0096.png",
+    "04_render/S02/F_0097.png",
+    "04_render/S02/F_0156.png",
+    "04_render/S02/F_0157.png",
+    "04_render/S02/F_0216.png",
+    "04_render/S03/F_0217.png",
+    "04_render/S03/F_0276.png",
+    "04_render/S03/F_0277.png",
+    "04_render/S03/F_0336.png"
+  ],
+  "rights_rows": 424,
+  "media": {
+    "07_output/Master.mp4": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "24/1",
+        "duration": "14.000000",
+        "nb_read_frames": "336"
+      }
+    ],
+    "08_preview/Preview.mp4": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "duration": "14.000000",
+        "nb_read_frames": "336"
+      }
+    ],
+    "08_preview/S01/Preview.mp4": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "duration": "4.000000",
+        "nb_read_frames": "96"
+      }
+    ],
+    "08_preview/S02/Preview.mp4": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "duration": "5.000000",
+        "nb_read_frames": "120"
+      }
+    ],
+    "08_preview/S03/Preview.mp4": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "duration": "5.000000",
+        "nb_read_frames": "120"
+      }
+    ]
+  },
+  "blender": {
+    "01_project/Aure.blend": [
+      {
+        "scene": "S01",
+        "first": 1,
+        "last": 96,
+        "camera_poses": 3,
+        "output": "//../04_render/S01/F_",
+        "meshes": 23,
+        "materials": 37,
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 10,
+        "transform": "AgX",
+        "look": "AgX - Medium High Contrast",
+        "rigid_baked": true,
+        "cache": "96 frames in memory (16 KiB)."
+      },
+      {
+        "scene": "S02",
+        "first": 97,
+        "last": 216,
+        "camera_poses": 3,
+        "output": "//../04_render/S02/F_",
+        "meshes": 24,
+        "materials": 37,
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 10,
+        "transform": "AgX",
+        "look": "AgX - Medium High Contrast",
+        "rigid_baked": true,
+        "cache": "120 frames in memory (20 KiB)."
+      },
+      {
+        "scene": "S03",
+        "first": 217,
+        "last": 336,
+        "camera_poses": 3,
+        "output": "//../04_render/S03/F_",
+        "meshes": 35,
+        "materials": 37,
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 10,
+        "transform": "AgX",
+        "look": "AgX - Medium High Contrast",
+        "rigid_baked": true,
+        "cache": "120 frames in memory (20 KiB)."
+      }
+    ],
+    "05_edit/Assembly.blend": [
+      {
+        "scene": "Assembly",
+        "first": 1,
+        "last": 336,
+        "strips": 3,
+        "sequence_images": 336
+      }
+    ]
+  },
+  "environment": {
+    "blender": "4.3.2",
+    "os": "Linux",
+    "arch": "x86_64",
+    "python": "3.12.16",
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "ffprobe": "7.1.6-0+deb13u1"
+  },
+  "source_commit": "5735b68ae1f6d14460ff0a6e7ac4613d47ef11c4",
+  "public_index_commit": "f87d66ae91db6b3fedcf6a7a3c38855fbc749561",
+  "verified_utc": "2026-12-30T07:29:55+00:00",
+  "full_sequence_comparison": {
+    "Master.mp4": {
+      "count": 336,
+      "PNG_RGB24_96x54_SHA256": "afea4e4adeafd9cbed562570067382e8ad08de90dee3ec5f88473a80fd0273e8",
+      "MP4_RGB24_96x54_SHA256": "a40599b933efc5fbdf595dd5ff72b25184b5ef66ffbd2924d894549730a50738",
+      "mean_MAE": 2.09787,
+      "max_frame_MAE": 2.36233,
+      "peak_frame": 255
+    }
+  },
+  "png": "1280x720 RGB16, 24/1, contiguous 1..336, all PNG chunk CRCs verified",
+  "sha256sum_lines": 426,
+  "total_including_checksum": 427,
+  "release_bytes": 946776095,
+  "original_asset_checks": {
+    "master_matches_package": true,
+    "timeline_matches_package": true,
+    "sums_match_package": true,
+    "volumes_verified": 15
+  },
+  "exit_codes": {
+    "Inspect.py": 0,
+    "MotionCheck.py": 0
+  },
+  "inspect_stdout": [
+    "AUDIT PASS S01 1 96 21 1 96 frames in memory (16 KiB). 3fd36e4f186ef2b6aea17de3c1f4962d353fb58c95977eb1ade8ed6ca5604469",
+    "AUDIT PASS S02 97 216 21 1 120 frames in memory (20 KiB). 3fd36e4f186ef2b6aea17de3c1f4962d353fb58c95977eb1ade8ed6ca5604469",
+    "AUDIT PASS S03 217 336 32 1 120 frames in memory (20 KiB). 3fd36e4f186ef2b6aea17de3c1f4962d353fb58c95977eb1ade8ed6ca5604469"
+  ],
+  "camera_distinct_sampled_matrices": {
+    "S01": 96,
+    "S02": 120,
+    "S03": 120
+  },
+  "measurement_scope": "Fresh directories and Blender processes on one Linux host. Recorded rerenders are original records only. No new renders or physical machine transfer."
+}
